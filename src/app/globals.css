@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* Biru baja: warna utama (tombol, fokus, link) */
+  --color-brand-50: #eef4f9;
+  --color-brand-100: #d9e7f2;
+  --color-brand-200: #b3cfe3;
+  --color-brand-600: #1f5f8f;
+  --color-brand-700: #184d75;
+  --color-brand-800: #123b5c;
+  --color-brand-900: #0e2d47;
+
+  /* Navy: sidebar & panel gelap */
+  --color-ink-800: #14263a;
+  --color-ink-900: #0d1b2b;
+}
+
+:root { color-scheme: light; }
+body {
+  background: #f2f4f7;
+  color: #1b2733;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+.num { font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 2px solid var(--color-brand-600); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
